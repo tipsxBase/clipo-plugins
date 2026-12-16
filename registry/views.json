@@ -1,0 +1,30 @@
+[
+  {
+    "id": "clipo.canvas",
+    "name": "Excalidraw",
+    "version": "1.4.1",
+    "apiVersion": 1,
+    "permissions": [
+      "workspace.view",
+      "storage.private",
+      "editor.drawing"
+    ],
+    "sha256": "1b4b4596c67b79a29c0c0e661afe4ebf3346a65ca2b8857a6b93b7a1374fc3e7",
+    "url": "clipo.canvas-1.4.1.clipoview",
+    "publisher": "clipo"
+  },
+  {
+    "id": "clipo.drawio",
+    "name": "Draw.io",
+    "version": "1.1.1",
+    "apiVersion": 1,
+    "permissions": [
+      "workspace.view",
+      "storage.private",
+      "editor.drawing"
+    ],
+    "sha256": "93a5d2eb0d4b169fba912e4b8c40716a49274ad6a32c44614f490b725606b2f9",
+    "url": "clipo.drawio-1.1.1.clipoview",
+    "publisher": "clipo"
+  }
+]
